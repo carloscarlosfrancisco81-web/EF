@@ -1,7 +1,8 @@
-#Criado por Carlos site de control florestal de Angola idade 14anos
+#Criado Por
+Cralos
 
 #Tecnologias utilizadas 
-1-CSS3
-2-HTML5
+CSS3
+HTML5
 
-#Aprendendo CSS e HTML na pratica
+#Aprendendo CSS3 e HTML5 na pratica
